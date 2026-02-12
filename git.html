@@ -1,0 +1,475 @@
+<html>
+<head>
+  <title>Eram A. - Computer Science Student Portfolio</title>
+  <h1 style="color: darkgreen; text-align: center;font-size: 55px;"><u><i><b>My Portfolio</b></u></h1></i>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: linear-gradient(135deg, #c1edf4 0%, #e0f7ff 100%);
+      font-family: 'Monotype Corsiva', cursive;
+      color: #333;
+      line-height: 1.6;
+      border: 8px solid rgb(46, 86, 42);
+    }
+    nav {
+      background: linear-gradient(90deg, rgb(245, 71, 179), rgb(255, 105, 200));
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: flex-end;
+      gap: 2rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: gold;
+      font-size: 18px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav a:hover {
+      color: white;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+  .header {
+      text-align: center;
+      padding: 3rem 2rem;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(240, 248, 255, 0.95));
+      margin-bottom: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+   h1 {
+      color: darkgreen;
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      text-decoration: underline;
+    }
+   .tagline {
+      color: rgb(245, 71, 179);
+      font-size: 1.3rem;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+   .profile-img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 4px solid rgb(66, 138, 246);
+      box-shadow: 0 0 20px rgb(62, 90, 124);
+      margin-bottom: 1.5rem;
+    }
+    .personal-info {
+      background: rgb(245, 248, 250);
+      padding: 1rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      display: inline-block;
+    }
+   .personal-info p {
+      margin: 0.3rem 0;
+      font-weight: bold;
+      color: #333;
+    }
+   .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+   section {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 10px;
+      padding: 2.5rem;
+      margin-bottom: 2.5rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+      color: darkgreen;
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      text-decoration: underline;
+      border-bottom: 3px solid rgb(245, 71, 179);
+      padding-bottom: 0.8rem;
+    }
+   h3 {
+      color: rgb(245, 71, 179);
+      font-size: 1.3rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.8rem;
+    }
+    p {
+      color: #333;
+      margin-bottom: 1rem;
+      line-height: 1.8;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+    .about-box {
+      background: rgb(245, 248, 250);
+      padding: 1.5rem;
+      border-radius: 8px;
+      border-left: 4px solid rgb(245, 71, 179);
+    }
+     .about-box h4 {
+      color: darkgreen;
+      margin-bottom: 0.8rem;
+      font-size: 1.1rem;
+    }
+    .education-item {
+      background: rgb(245, 248, 250);
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid rgb(66, 138, 246);
+    }
+    .education-item h4 {
+      color: darkgreen;
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+    .education-item .details {
+      color: rgb(245, 71, 179);
+      font-weight: bold;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .project-card {
+      background: linear-gradient(135deg, #f5f5f5, #ffffff);
+      border: 2px solid rgb(245, 71, 179);
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      border-color: rgb(66, 138, 246);
+    }
+   .project-card h4 {
+      color: darkgreen;
+      font-size: 1.2rem;
+      margin-bottom: 0.8rem;
+    }
+    .project-card {
+      color: rgb(245, 71, 179);
+      font-size: 0.85rem;
+      font-weight: bold;
+      margin-bottom: 0.8rem;
+    }
+    .skills-container {
+      margin-top: 1.5rem;
+    }
+   .skill-category {
+      margin-bottom: 2rem;
+    }
+     .skill-category h4 {
+      color: darkgreen;
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .skills-list li {
+      background: linear-gradient(135deg, rgb(245, 71, 179), rgb(255, 105, 200));
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .skills-list li:hover {
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    }
+    .achievement-item {
+      background: rgb(245, 248, 250);
+      padding: 1.2rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      border-left: 4px solid rgb(66, 138, 246);
+    }
+    .achievement-item strong {
+      color: darkgreen;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .contact-info {
+      background: linear-gradient(135deg, rgb(245, 248, 250), rgb(240, 248, 255));
+      padding: 2rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      border-left: 4px solid rgb(245, 71, 179);
+    }
+    .contact-info p {
+      margin: 0.8rem 0;
+      font-weight: bold;
+    }
+    .contact-links {
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .contact-links a {
+      background: linear-gradient(135deg, rgb(245, 71, 179), rgb(255, 105, 200));
+      color: white;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .contact-links a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .comment-section {
+      background: rgb(245, 248, 250);
+      padding: 2rem;
+      border-radius: 8px;
+      margin-top: 1rem;
+      border: 2px solid rgb(245, 71, 179);
+    }
+    .comment-prompt {
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      font-size: 1.1rem;
+      color: darkgreen;
+    }
+    .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .radio-group label {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+     input[type="radio"] {
+      width: 20px;
+      height: 20px;
+      accent-color: rgb(245, 71, 179);
+    }
+    .submit-btn {
+      background: linear-gradient(135deg, rgb(181, 255, 141), rgb(200, 255, 150));
+      color: rgb(244, 233, 22);
+      padding: 1rem 2.5rem;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 1.05rem;
+      display: inline-block;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+   .submit-btn:hover {
+      background: linear-gradient(135deg, navy, darkblue);
+      color: white;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    }
+    .submit-btn:active {
+      background: linear-gradient(135deg, rgb(200, 50, 50), rgb(220, 70, 70));
+    }
+    .marquee-footer {
+      background: linear-gradient(90deg, green, darkgreen);
+      color: white;
+      font-size: 1.5rem;
+      padding: 1.5rem;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 3rem;
+      letter-spacing: 2px;
+    }
+      .header {
+        padding: 1.5rem;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    .skills-list {
+        justify-content: center;
+      }
+      .radio-group {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      section {
+        padding: 1.5rem;
+      }
+    hr {
+      border: none;
+      height: 2px;
+      background: linear-gradient(90deg, rgb(245, 71, 179), transparent);
+      margin: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+  <div class="header">
+    <h1>Eram A.</h1>
+    <p>Computer Science and Engineering Student</p>
+    <img src="output/download (1).jpg" alt="Profile Picture" class="profile-img">
+    <div style="background-color: aquamarine;border-color: cadetblue;box-shadow: aquamarine;">
+      <p>Bannari Amman Institute of Technology</p>
+      <p>B.E. Computer Science and Engineering (1st Year)</p>
+      <p>Erode, Tamil Nadu</p>
+    </div>
+  </div>
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I'm Eram A., a passionate first-year Computer Science and Engineering student at Bannari Amman Institute of Technology. I am enthusiastic about technology and committed to continuous learning and growth in the field of software development.</p>
+      <div>
+        <div>
+          <h4><u>Career Goal</u></h4>
+          <p>My aspiration is to become a competent full-stack developer with expertise in modern web technologies and artificial intelligence. I aim to build impactful applications that solve real-world problems.</p>
+        </div>
+        <div>
+          <h4><u>Learning Journey</u></h4>
+          <p>I am actively expanding my technical knowledge through coursework and self-study. My focus areas include web development and AI based projects.</p>
+        </div>
+      </div>
+    </section>
+    <section id="education">
+      <h2><u>Education</u></h2>
+      <div>
+        <h4><u>Bachelor of Engineering in Computer Science and Engineering</u></h4>
+        <div>Bannari Amman Institute of Technology, Erode</div>
+        <p>Pursuing B.E. degree in Computer Science and Engineering. Currently in 1st Year with focus on core computer science subjects including Data Structures, Programming Languages, and Database Management.</p>
+      </div>
+     <div>
+        <h4><u>12th Grade - Higher Secondary Education</u></h4>
+        <div>State Board</div>
+        <p>Completed higher secondary education with strong foundation in Mathematics, Physics, and Chemistry.</p>
+      </div>
+    </section>
+    <section id="projects">
+      <h2><u>Projects & Works</u></h2>
+      <p>Here are some projects I have worked on during my learning journey:</p>
+      <div>
+        <div>
+          <h4><u>Portfolio Website</u></h4>
+          <p>Technologies: HTML5, CSS3</p>
+          <p>Designed and developed a personal portfolio website to showcase my skills, projects, and professional information using HTML and CSS.</p>
+        </div>
+<div>
+          <h4><u>Coursework Projects</u></h4>
+          <p>Technologies: C Programming, Data Structures</p>
+          <p>Completed multiple programming assignments including implementations of linked lists, stacks, queues, and basic algorithms. Developed problem-solving skills through hands-on coding.</p>
+        </div>
+       <div>
+          <h4><u>Web Development Assignments</u></h4>
+          <p>Technologies: HTML, CSS</p>
+          <p>Created various web-based projects as part of coursework. Gained practical experience in front-end development and web design principles.</p>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+      <h2><u>Technical Skills</u></h2>
+      <div class="skills-container">
+        <div class="skill-category">
+          <ul class="skills-list">
+            <li>Learning C</li>
+            <li>Learning HTML</li>
+            <li>Learning CSS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="achievements">
+      <h2><u>Achievements & Recognition</u></h2>
+      <div class="achievement-item">
+        <strong>College Admission</strong>
+        <p>Successfully admitted to Bannari Amman Institute of Technology, a premier engineering institution in Tamil Nadu, India.</p>
+      </div>
+<div class="achievement-item">
+        <strong>Active Learner</strong>
+        <p>Consistently engaged in coursework and self-learning to master fundamental computer science concepts and programming skills.</p>
+      </div>
+<div class="achievement-item">
+        <strong>Portfolio Development</strong>
+        <p>Created a professional portfolio website showcasing academic projects and skills, demonstrating commitment to personal branding and professional development.</p>
+      </div>
+    </section>
+    <section id="contact">
+      <h2><u>Contact Information</u></h2>
+      <div class="contact-info">
+        <p>Email: erama.cs25@bitsathy.ac.in</p>
+        <p>College: Bannari Amman Institute of Technology</p>
+        <p>Location: Erode, Tamil Nadu, India</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+        <div class="contact-links">
+          <a href="mailto:erama.cs25@bitsathy.ac.in">Send Email</a>
+          <a href="#contact">Connect on LinkedIn</a>
+          <a href="#contact">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+    <section id="feedback">
+      <h2><u>Your Feedback</u></h2>
+      <div class="comment-section">
+        <div class="comment-prompt">
+          <p>I would greatly appreciate your feedback on my portfolio. Your thoughts will help me improve and grow as a developer. How do you feel about this portfolio?</p>
+        </div>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="feedback" value="Excellent">
+            Excellent
+          </label>
+          <label>
+            <input type="radio" name="feedback" value="Good">
+            Good
+          </label>
+          <label>
+            <input type="radio" name="feedback" value="Satisfactory">
+            Satisfactory
+          </label>
+          <label>
+            <input type="radio" name="feedback" value="Needs Improvement">
+            Needs Improvement
+          </label>
+        </div>
+        <button class="submit-btn"><a href="sample.txt">Submit Feedback</a></button>
+      </div>
+    </section>
+  </div>
+  <div class="marquee-footer">
+    THANK YOU FOR VISITING MY PORTFOLIO!
+  </div>
+</body>
+</html>
